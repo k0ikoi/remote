@@ -1,0 +1,24 @@
+# 快手 Kuaishou - 核心
+host-suffix, gifshow.com, Kuaishou
+host-suffix, ksapisrv.com, Kuaishou
+host-suffix, kuaishou.com, Kuaishou
+host-suffix, kuaishouzt.com, Kuaishou
+host-suffix, kwaicdn.com, Kuaishou
+host-suffix, kwaixiaodian.com, Kuaishou
+host-suffix, kwimgs.com, Kuaishou
+host-suffix, kspkg.com, Kuaishou
+host-suffix, yximgs.com, Kuaishou
+
+# 快手 - 直播 / 电商 / 海外节点（*kwai.com 是一批独立注册的域名，不是 kwai.com 的子域名，要逐个写）
+host-suffix, beckwai.com, Kuaishou
+host-suffix, eckwai.com, Kuaishou
+host-suffix, ecukwai.com, Kuaishou
+host-suffix, inkwai.com, Kuaishou
+host-suffix, wsbkwai.com, Kuaishou
+host-suffix, wskwai.com, Kuaishou
+host-suffix, wsukwai.com, Kuaishou
+
+# 快手 - 基础设施（日志里只见到这几个子域，没给整个根域名）
+host, hdns.k-dyn.com, Kuaishou
+host-suffix, kwd.inkuai.com, Kuaishou
+host-suffix, xxpkg.com, Kuaishou

@@ -1,13 +1,25 @@
-.youtubei.googleapis.com
-.yt3.ggpht.com
-.googlevideo.com
-.gvt2.com
-.withyoutube.com
-.youtu.be
-.youtube-nocookie.com
-.youtube.com
-.youtubeeducation.com
-.youtubegaming.com
-.youtubekids.com
-.yt.be
-.ytimg.com
+# YouTube
+host-suffix, ggpht.cn, YouTube
+host-suffix, ggpht.com, YouTube
+host-suffix, googlevideo.com, YouTube
+host-suffix, gvt1.com, YouTube
+host-suffix, gvt2.com, YouTube
+host-suffix, wide-youtube.l.google.com, YouTube
+host-suffix, withyoutube.com, YouTube
+host-suffix, youtu.be, YouTube
+host-suffix, youtube-nocookie.com, YouTube
+host-suffix, youtube-ui.l.google.com, YouTube
+host-suffix, youtube.com, YouTube
+host-suffix, youtube.googleapis.com, YouTube
+host-suffix, youtubeeducation.com, YouTube
+host-suffix, youtubegaming.com, YouTube
+host-suffix, youtubei.googleapis.com, YouTube
+host-suffix, youtubekids.com, YouTube
+host-suffix, yt.be, YouTube
+host-suffix, ytimg.com, YouTube
+
+# YouTube - 可选
+host-suffix, video.google.com, YouTube
+host-suffix, youtube.co.jp, YouTube
+user-agent, YouTube*, YouTube
+user-agent, com.google.ios.youtube*, YouTube

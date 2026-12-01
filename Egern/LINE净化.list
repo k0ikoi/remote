@@ -1,0 +1,16 @@
+# LINE 净化
+
+# 广告
+host-suffix, ad.line-scdn.net, Reject Select
+
+# 首页 / 资讯流
+host, line-home.flvcdn.net, Reject Select
+host, line-home.line-scdn.net, Reject Select
+host-suffix, news-obs.line-scdn.net, Reject Select
+
+# AI / 推荐建议
+host-suffix, ai-chat-public.line-apps.com, Reject Select
+host-suffix, talk-suggestions-tos.landpress.line.me, Reject Select
+
+# 其他
+host, square-api.line.me, Reject Select

@@ -1,11 +1,21 @@
-#paypal
+# PayPal 本体
 host-suffix, paypal.com, PayPal
-host-suffix, paypalobjects.com, PayPal
-host-suffix, braintreegateway.com, PayPal
-host-suffix, braintree-api.com, PayPal
-host-suffix, paypalcorp.com, PayPal
 host-suffix, paypal.me, PayPal
-host-suffix, data.service.paypal.com, PayPal
+host-suffix, paypal-corp.com, PayPal
+host-suffix, paypal-mktg.com, PayPal
+host-suffix, paypal-prepaid.com, PayPal
+host-suffix, paypalcorp.com, PayPal
+host-suffix, paypalobjects.com, PayPal
+host-suffix, pypl.com, PayPal
+
+# Braintree
+host-suffix, braintree-api.com, PayPal
+host-suffix, braintreegateway.com, PayPal
+host-suffix, braintreepayments.com, PayPal
+
+# 子公司 / 旗下服务
 host-suffix, honey.io, PayPal
+host-suffix, paydiant.com, PayPal
+host-suffix, simility.com, PayPal
 host-suffix, venmo.com, PayPal
 host-suffix, xoom.com, PayPal

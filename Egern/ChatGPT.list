@@ -2,3 +2,8 @@
 .openai.com
 .revenuecat.com
 .sora.com
+
+revenuecat.com, ChatGPT
+host-suffix, openai.com, ChatGPT
+host-suffix, chatgpt.com, ChatGPT
+

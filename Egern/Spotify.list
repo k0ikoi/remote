@@ -29,3 +29,8 @@ domain_suffix_set:
   - tospotify.com
 domain_keyword_set:
   - spotify
+host-suffix, scdn.co, Spotify
+host-suffix, tospotify.com, Spotify
+host-suffix, spotify.com, Spotify
+host-suffix, spotifycdn.com, Spotify
+

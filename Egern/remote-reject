@@ -1,26 +1,40 @@
-# 字节 / TikTok
+# ==================== 字节跳动 / TikTok ====================
+# amemv.com
 host, mon0-misc-hl.amemv.com, reject
-host, mssdk3-normal-hj.zijieapi.com, reject
-host, polaris5-normal-lq.zijieapi.com, reject
-host-suffix, ad.zijieapi.com, reject
-host-suffix, applog.zijieapi.com, reject
-host-suffix, bdurl.net, reject
-host-suffix, feedback-c.zijieapi.com, reject
-host-suffix, log.snssdk.com, reject
 host-suffix, log0-misc-lf.amemv.com, reject
 host-suffix, log5-misc-lf.amemv.com, reject
+# bdurl.net
+host-suffix, bdurl.net, reject
+# byteoversea.com
+host-suffix, log.byteoversea.com, reject
+# snssdk.com
+host-suffix, log.snssdk.com, reject
+# tiktok.com
+host-suffix, ads-api.tiktok.com, reject
+host-suffix, ads-sg.tiktok.com, reject
+host-suffix, ads.tiktok.com, reject
+host-suffix, analytics-sg.tiktok.com, reject
+host-suffix, analytics.tiktok.com, reject
+host-suffix, business-api.tiktok.com, reject
+# tiktokv.com
+host-suffix, mon22-normal-useast1a.tiktokv.com, reject
+host-suffix, mon31-normal-useast1a.tiktokv.com, reject
+# zijieapi.com
+host-suffix, ad.zijieapi.com, reject
+host-suffix, applog.zijieapi.com, reject
+host-suffix, feedback-c.zijieapi.com, reject
 host-suffix, mcs.zijieapi.com, reject
 host-suffix, minigame5-normal-hl.zijieapi.com, reject
 host-suffix, minigame5-normal-lq.zijieapi.com, reject
 host-suffix, mon.zijieapi.com, reject
-host-suffix, mon22-normal-useast1a.tiktokv.com, reject
-host-suffix, mon31-normal-useast1a.tiktokv.com, reject
 host-suffix, mssdk.zijieapi.com, reject
+host, mssdk3-normal-hj.zijieapi.com, reject
 host-suffix, os-mon.zijieapi.com, reject
 host-suffix, pc-mon.zijieapi.com, reject
 host-suffix, polaris.zijieapi.com, reject
 host-suffix, polaris3-normal-lf.zijieapi.com, reject
 host-suffix, polaris5-normal-lf.zijieapi.com, reject
+host, polaris5-normal-lq.zijieapi.com, reject
 host-suffix, saveu5-normal-lq.zijieapi.com, reject
 host-suffix, starkgame.zijieapi.com, reject
 host-suffix, timon.zijieapi.com, reject
@@ -29,44 +43,114 @@ host-suffix, tnc0-bjlgy.zijieapi.com, reject
 host-suffix, vcs.zijieapi.com, reject
 host-suffix, view.zijieapi.com, reject
 
-# Apple
+# ==================== 国内其他（B站 / 小红书 / 腾讯 / 百度 等） ====================
+# 360
+host-suffix, 360.cn, reject
+host-suffix, m.sug.so.com, reject
+# 百度
+host, api.map.baidu.com, reject
+# B站
+host-suffix, dataflow.biliapi.com, reject
+host-suffix, httpdns.bilivideo.com, reject
+# 个推
+host-suffix, gepush.com, reject
+# 熊猫外卖
+host, trace-jp.hungrypanda.co, reject
+host, track-jpn.hungrypanda.co, reject
+# 腾讯
+host-suffix, otheve.beacon.qq.com, reject
+host-suffix, sdk.e.qq.com, reject
+host-suffix, wxs.qq.com, reject
+# 淘宝
+host-suffix, audid-api.taobao.com, reject
+# 小红书
+host, apm-native.xiaohongshu.com, reject
+host-suffix, apm-fe.xiaohongshu.com, reject
+host-suffix, crash.xiaohongshu.com, reject
+# 知乎
+host-suffix, oia.zhihu.com, reject
+# 腾讯 HTTPDNS
+ip-cidr, 119.29.29.90/32, reject
+
+# ==================== Apple ====================
 host-suffix, books-analytics-events.apple.com, reject
 host-suffix, iadsdk.apple.com, reject
 host-suffix, metrics.icloud.com, reject
 host-suffix, notes-analytics-events.apple.com, reject
 host-suffix, weather-analytics-events.apple.com, reject
 
-# 统计 / 监控 / SDK
-host-suffix, api.segment.io, reject
+# ==================== LINE ====================
+host-suffix, ai-chat-public.line-apps.com, reject
+host, ai-friends-web.line-apps.com, reject
+host, ch-news.line-apps.com, reject
+host, liff-lyp-premium.line-apps.com, reject
+host, line-x-openai.line-apps.com, reject
+host, line-ai.landpress.line.me, reject
+host-suffix, talk-suggestions-tos.landpress.line.me, reject
+host, terms2.line.me, reject
+
+# ==================== Yahoo ====================
+host-suffix, ads.yahoo.com, reject
+host-suffix, analytics.query.yahoo.com, reject
+host-suffix, analytics.yahoo.com, reject
+host-suffix, gemini.yahoo.com, reject
+host-suffix, geo.yahoo.com, reject
+host-suffix, log.fc.yahoo.com, reject
+host-suffix, partnerads.ysm.yahoo.com, reject
+host-suffix, udcm.yahoo.com, reject
+host-suffix, adtech.yahooinc.com, reject
+
+# ==================== Yandex ====================
+host-suffix, extmaps-api.yandex.net, reject
+host-suffix, offerwall.yandex.net, reject
+host-suffix, adfox.yandex.ru, reject
+host-suffix, adfstat.yandex.ru, reject
+host-suffix, appmetrica.yandex.ru, reject
+host-suffix, metrika.yandex.ru, reject
+
+# ==================== 统计 / 监控 / 崩溃上报 / SDK ====================
 host-suffix, api2.amplitude.com, reject
-host-suffix, browser-intake-datadoghq.com, reject
-host-suffix, collector.github.com, reject
+host-suffix, appsflyersdk.com, reject
 host-suffix, gaspra.iad-03.braze.com, reject
+host-suffix, api.bugsnag.com, reject
+host-suffix, app.bugsnag.com, reject
+host-suffix, notify.bugsnag.com, reject
+host-suffix, sessions.bugsnag.com, reject
+host-suffix, a.nel.cloudflare.com, reject
+host-suffix, customeriomail.com, reject
+host-suffix, browser-intake-datadoghq.com, reject
+host-suffix, error-report.com, reject
+host-suffix, app.getsentry.com, reject
+host-suffix, collector.github.com, reject
 host-suffix, mixpanel.com, reject
+host-suffix, api-esp-ap.piano.io, reject
+host-suffix, crash.rnote.com, reject
+host-suffix, api.segment.io, reject
+host-suffix, browser.sentry-cdn.com, reject
 host-suffix, sentry.io, reject
 host-suffix, split.io, reject
 host-suffix, umeng.com, reject
 
-# B站 / 小红书 / 腾讯 / 其他国内
-host, apm-native.xiaohongshu.com, reject
-host-suffix, alxd.addlv.smt.docomo.ne.jp, reject
-host-suffix, apm-fe.xiaohongshu.com, reject
-host-suffix, audid-api.taobao.com, reject
-host-suffix, crash.xiaohongshu.com, reject
-host-suffix, dataflow.biliapi.com, reject
-host-suffix, httpdns.bilivideo.com, reject
-host-suffix, oia.zhihu.com, reject
-host-suffix, otheve.beacon.qq.com, reject
-host-suffix, sdk.e.qq.com, reject
-
-# 广告 / 其他
-host-suffix, cnt.xhamster19.com, reject
+# ==================== 广告 / 成人 / 钓鱼 / 垃圾域名 ====================
 host-suffix, ms4.applvn.com, reject
+host-suffix, discover-news.tokyo, reject
+host-suffix, alxd.addlv.smt.docomo.ne.jp, reject
+host-suffix, duckdns.org, reject
+host-suffix, faphouse.com, reject
+host-suffix, kiddinglyeven.com, reject
+host, ad2.trafficgate.net, reject
 host-suffix, www.uetehrdffi.com, reject
 host-suffix, www.xcfxmzezkbceu.com, reject
+host-suffix, cnt.xhamster19.com, reject
+host-suffix, xcwpx.xyz, reject
+# 仿冒 WhatsApp
+host-suffix, whaastppp.com, reject
+host-suffix, whsatpp.cc, reject
 #host-suffix, static.doubleclick.net, reject
 
-
-
-#路由不佳延迟非常大的测速点
+# ==================== 杂项 ====================
+# 路由不佳、延迟非常大的测速点
 host, ookla2.mbspeed.net, reject
+host-suffix, ping0.cc, reject
+
+

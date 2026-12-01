@@ -1,26 +1,19 @@
-no_resolve: true
-domain_set:
-  - netflix.com.edgesuite.net
-domain_suffix_set:
-  - fast.com
-  - netflix.com
-  - netflix.net
-  - netflixdnstest0.com
-  - netflixdnstest1.com
-  - netflixdnstest2.com
-  - netflixdnstest3.com
-  - netflixdnstest4.com
-  - netflixdnstest5.com
-  - netflixdnstest6.com
-  - netflixdnstest7.com
-  - netflixdnstest8.com
-  - netflixdnstest9.com
-  - nflxext.com
-  - nflximg.com
-  - nflximg.net
-  - nflxso.net
-  - nflxvideo.net
-domain_keyword_set:
-  - apiproxy-device-prod-nlb-
-  - dualstack.apiproxy-
-  - netflixdnstest
+# Netflix
+host, netflix.com.edgesuite.net, Netflix
+host-suffix, fast.com, Netflix
+host-suffix, netflix.com, Netflix
+host-suffix, netflix.net, Netflix
+host-suffix, nflxext.com, Netflix
+host-suffix, nflximg.com, Netflix
+host-suffix, nflximg.net, Netflix
+host-suffix, nflxsearch.net, Netflix
+host-suffix, nflxso.net, Netflix
+host-suffix, nflxvideo.net, Netflix
+host-keyword, apiproxy-device-prod-nlb-, Netflix
+host-keyword, dualstack.apiproxy-, Netflix
+host-keyword, dualstack.ichnaea-web-, Netflix
+host-keyword, netflixdnstest, Netflix
+
+# Netflix - 可选（原表里的两个精确主机：Akamai 边缘 + 设备指纹校验）
+#host, e13252.dscg.akamaiedge.net, Netflix
+#host, h-netflix.online-metrix.net, Netflix

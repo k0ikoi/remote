@@ -1,15 +1,16 @@
-.grok.com
-.periscope.tv
-.pscp.tv
-.t.co
-.twimg.co
-.twimg.com
-.twimg.org
-.x.com
-.twitter.com
-#
-#
-IP-ASN,13414,no-resolve
-IP-ASN,35995,no-resolve
-IP-ASN,54888,no-resolve
-IP-ASN,63179,no-resolve
+# X / Twitter / Grok
+host-suffix, grok.com, X
+host-suffix, periscope.tv, X
+host-suffix, pscp.tv, X
+host-suffix, t.co, X
+host-suffix, twimg.co, X
+host-suffix, twimg.com, X
+host-suffix, twimg.org, X
+host-suffix, twitter.com, X
+host-suffix, x.com, X
+
+# X / Twitter ASN
+IP-ASN, 13414, X, no-resolve
+IP-ASN, 35995, X, no-resolve
+IP-ASN, 54888, X, no-resolve
+IP-ASN, 63179, X, no-resolve

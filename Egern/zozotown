@@ -1,0 +1,9 @@
+# ZOZOTOWN
+host-suffix, zozo.jp, zozo
+host-suffix, zozo.com, zozo
+
+# 可选：WEAR（穿搭 App，账号和 ZOZO 通用，帖子会跳回 ZOZOTOWN 商品页）
+host-suffix, wear.jp, zozo
+
+# 可选：ZOZOFIT（3D 身体扫描，基本是海外向服务，用不到可不加）
+host-suffix, zozofit.com, zozo

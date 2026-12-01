@@ -1,0 +1,67 @@
+# 字节 / TikTok
+host, mon0-misc-hl.amemv.com, reject
+host, mssdk3-normal-hj.zijieapi.com, reject
+host, polaris5-normal-lq.zijieapi.com, reject
+host-suffix, ad.zijieapi.com, reject
+host-suffix, applog.zijieapi.com, reject
+host-suffix, bdurl.net, reject
+host-suffix, feedback-c.zijieapi.com, reject
+host-suffix, log.snssdk.com, reject
+host-suffix, log0-misc-lf.amemv.com, reject
+host-suffix, log5-misc-lf.amemv.com, reject
+host-suffix, mcs.zijieapi.com, reject
+host-suffix, minigame5-normal-hl.zijieapi.com, reject
+host-suffix, minigame5-normal-lq.zijieapi.com, reject
+host-suffix, mon.zijieapi.com, reject
+host-suffix, mon22-normal-useast1a.tiktokv.com, reject
+host-suffix, mon31-normal-useast1a.tiktokv.com, reject
+host-suffix, mssdk.zijieapi.com, reject
+host-suffix, os-mon.zijieapi.com, reject
+host-suffix, pc-mon.zijieapi.com, reject
+host-suffix, polaris.zijieapi.com, reject
+host-suffix, polaris3-normal-lf.zijieapi.com, reject
+host-suffix, polaris5-normal-lf.zijieapi.com, reject
+host-suffix, saveu5-normal-lq.zijieapi.com, reject
+host-suffix, starkgame.zijieapi.com, reject
+host-suffix, timon.zijieapi.com, reject
+host-suffix, tnc0-alisc1.zijieapi.com, reject
+host-suffix, tnc0-bjlgy.zijieapi.com, reject
+host-suffix, vcs.zijieapi.com, reject
+host-suffix, view.zijieapi.com, reject
+
+# Apple
+host-suffix, books-analytics-events.apple.com, reject
+host-suffix, iadsdk.apple.com, reject
+host-suffix, metrics.icloud.com, reject
+host-suffix, notes-analytics-events.apple.com, reject
+host-suffix, weather-analytics-events.apple.com, reject
+
+# 统计 / 监控 / SDK
+host-suffix, api.segment.io, reject
+host-suffix, api2.amplitude.com, reject
+host-suffix, browser-intake-datadoghq.com, reject
+host-suffix, collector.github.com, reject
+host-suffix, gaspra.iad-03.braze.com, reject
+host-suffix, mixpanel.com, reject
+host-suffix, sentry.io, reject
+host-suffix, split.io, reject
+host-suffix, umeng.com, reject
+
+# B站 / 小红书 / 腾讯 / 其他国内
+host, apm-native.xiaohongshu.com, reject
+host-suffix, alxd.addlv.smt.docomo.ne.jp, reject
+host-suffix, apm-fe.xiaohongshu.com, reject
+host-suffix, audid-api.taobao.com, reject
+host-suffix, crash.xiaohongshu.com, reject
+host-suffix, dataflow.biliapi.com, reject
+host-suffix, httpdns.bilivideo.com, reject
+host-suffix, oia.zhihu.com, reject
+host-suffix, otheve.beacon.qq.com, reject
+host-suffix, sdk.e.qq.com, reject
+
+# 广告 / 其他
+host-suffix, cnt.xhamster19.com, reject
+host-suffix, ms4.applvn.com, reject
+host-suffix, www.uetehrdffi.com, reject
+host-suffix, www.xcfxmzezkbceu.com, reject
+#host-suffix, static.doubleclick.net, reject

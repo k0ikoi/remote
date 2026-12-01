@@ -65,3 +65,8 @@ host-suffix, ms4.applvn.com, reject
 host-suffix, www.uetehrdffi.com, reject
 host-suffix, www.xcfxmzezkbceu.com, reject
 #host-suffix, static.doubleclick.net, reject
+
+
+
+#路由不佳延迟非常大的测速点
+host, ookla2.mbspeed.net, reject

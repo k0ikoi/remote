@@ -1,101 +1,89 @@
-.bytednsdoc.com
-.zjcdn.com
+.activity-wbsj.com
+.aihst8.com
+.amemv.cn
 .amemv.com
+.amemv.net
+.awemeughun.com
+.awemeuglang.com
+.awemeugsoul.com
+.awemeugwave.com
+.betastar.cn
+.boxdouyin.com
+.bytecdn.com
+.bytednsdoc.com
+.byteeffecttos.com
+.bytegecko.com
+.bytehwm.com
+.byteimg.com
+.bytemaimg.com
+.bytetos.com
+.cookicut.com
+.doupay.com
+.douyin.com
+.douyinact.com
+.douyinact.net
 .douyincdn.com
+.douyinec.com
+.douyinfe.com
+.douyinliving.com
+.douyinmusicpromotion.com
+.douyinpay.com
 .douyinpic.com
 .douyinstatic.com
 .douyinvod.com
+.duoshan.com
+.ecombdapi.com
+.ecombdimg.com
+.huoshan.com
+.huoshancdn.com
+.huoshangroup.com
+.huoshanimg.com
+.huoshanlive.com
+.huoshanparty.com
+.huoshanstatic.com
+.huoshante8.com
+.huoshanvideo.cn
+.huoshanvideo.net
+.huoshanvod.com
+.huoshanxiaoshipin.cn
+.huoshanxiaoshipin.net
+.huoshanzhibo.cn
+.huoshanzhibo.com
+.huoshanzhibo.net
+.hypercachenode.com
+.idouyinliving.com
+.idouyinpic.com
+.idouyinstatic.com
 .idouyinvod.com
+.iesdouyin.com
+.iesdouyin.net
+.ieshuodong.cn
+.ieshuodong.net
+.ihst8.com
+.ihuoshanimg.com
+.ihuoshanlive.com
+.ihuoshanstatic.com
+.ihuoshanvod.com
 .ixigua.com
 .ixiguavideo.com
+.kolbuyer.cn
+.lifexue.com
+.nextvid.net
+.open-douyin.com
+.ppkankan01.com
 .pstatp.com
+.qishui.cn
+.qishui.com
+.qishui.com.cn
+.qishuimusic.cn
+.qishuimusic.com.cn
 .snssdk.com
+.supercachenet.com
+.supercachenode.com
 .toutiao.com
-
-host-suffix, douyin.com, Douyin
-host-suffix, douyincdn.com, Douyin
-host-suffix, douyinpic.com, Douyin
-host-suffix, douyinstatic.com, Douyin
-host-suffix, douyinvod.com, Douyin
-host-suffix, douyinfe.com, Douyin
-host-suffix, douyinliving.com, Douyin
-host-suffix, douyinact.com, Douyin
-host-suffix, douyinact.net, Douyin
-host-suffix, douyinmusicpromotion.com, Douyin
-host-suffix, iesdouyin.com, Douyin
-host-suffix, iesdouyin.net, Douyin
-host-suffix, idouyinpic.com, Douyin
-host-suffix, idouyinstatic.com, Douyin
-host-suffix, idouyinvod.com, Douyin
-host-suffix, idouyinliving.com, Douyin
-host-suffix, amemv.com, Douyin
-host-suffix, amemv.cn, Douyin
-host-suffix, amemv.net, Douyin
-host-suffix, awemeughun.com, Douyin
-host-suffix, awemeuglang.com, Douyin
-host-suffix, awemeugsoul.com, Douyin
-host-suffix, awemeugwave.com, Douyin
-host-suffix, activity-wbsj.com, Douyin
-host-suffix, aihst8.com, Douyin
-host-suffix, ihst8.com, Douyin
-host-suffix, wohst8.com, Douyin
-host-suffix, betastar.cn, Douyin
-host-suffix, boxdouyin.com, Douyin
-host-suffix, cookicut.com, Douyin
-host-suffix, duoshan.com, Douyin
-host-suffix, ieshuodong.cn, Douyin
-host-suffix, ieshuodong.net, Douyin
-host-suffix, kolbuyer.cn, Douyin
-host-suffix, nextvid.net, Douyin
-host-suffix, ppkankan01.com, Douyin
-host-suffix, hypercachenode.com, Douyin
-host-suffix, supercachenet.com, Douyin
-host-suffix, supercachenode.com, Douyin
-host-suffix, ultracachenode.com, Douyin
-host-suffix, huoshan.com, Douyin
-host-suffix, huoshancdn.com, Douyin
-host-suffix, huoshanimg.com, Douyin
-host-suffix, ihuoshanimg.com, Douyin
-host-suffix, huoshanlive.com, Douyin
-host-suffix, ihuoshanlive.com, Douyin
-host-suffix, huoshanstatic.com, Douyin
-host-suffix, ihuoshanstatic.com, Douyin
-host-suffix, huoshanvod.com, Douyin
-host-suffix, ihuoshanvod.com, Douyin
-host-suffix, huoshangroup.com, Douyin
-host-suffix, huoshanparty.com, Douyin
-host-suffix, huoshante8.com, Douyin
-host-suffix, woaihuoshan.com, Douyin
-host-suffix, huoshanvideo.cn, Douyin
-host-suffix, huoshanvideo.net, Douyin
-host-suffix, huoshanxiaoshipin.cn, Douyin
-host-suffix, huoshanxiaoshipin.net, Douyin
-host-suffix, huoshanzhibo.cn, Douyin
-host-suffix, huoshanzhibo.com, Douyin
-host-suffix, huoshanzhibo.net, Douyin
-host-suffix, qishui.com, Douyin
-host-suffix, qishui.cn, Douyin
-host-suffix, qishui.com.cn, Douyin
-host-suffix, qishuimusic.cn, Douyin
-host-suffix, qishuimusic.com.cn, Douyin
-host-suffix, douyinec.com, Douyin
-host-suffix, douyinpay.com, Douyin
-host-suffix, ulpay.com, Douyin
-host-suffix, lifexue.com, Douyin
-host-suffix, open-douyin.com, Douyin
-
-
-host-suffix, zijieapi.com, Douyin
-host-suffix, snssdk.com, Douyin
-host-suffix, ecombdapi.com, Douyin
-host-suffix, ecombdimg.com, Douyin
-host-suffix, bytegecko.com, Douyin
-host-suffix, byteimg.com, Douyin
-host-suffix, bytetos.com, Douyin
-host-suffix, bytehwm.com, Douyin
-host-suffix, bytecdn.com, Douyin
-host-suffix, byteeffecttos.com, Douyin
-host-suffix, bytednsdoc.com, Douyin
-host-suffix, bytemaimg.com, Douyin
-host-suffix, zjcdn.com, Douyin
-host-suffix, doupay.com, Douyin
+.ulpay.com
+.ultracachenode.com
+.woaihuoshan.com
+.wohst8.com
+.zijieapi.com
+.zjcdn.com

@@ -1,36 +1,29 @@
-no_resolve: true
-domain_set:
-  - audio4-ak-spotify-com.akamaized.net
-  - cdn-spotify-experiments.conductrics.com
-  - heads-ak-spotify-com.akamaized.net
-  - spotify.com.edgesuite.net
-  - spotify.map.fastly.net
-  - spotify.map.fastlylb.net
-domain_suffix_set:
-  - audio-ak-spotify-com.akamaized.net
-  - byspotify.com
-  - heads4-ak-spotify-com.akamaized.net
-  - pscdn.co
-  - scdn.co
-  - spoti.fi
-  - spotify-com.akamaized.net
-  - spotify-everywhere.com
-  - spotify.app.link
-  - spotify.com
-  - spotify.design
-  - spotifycdn.com
-  - spotifycdn.net
-  - spotifycharts.com
-  - spotifycodes.com
-  - spotifyforbrands.com
-  - spotifyjobs.com
-  - spotifynewsroom.jp
-  - spotilocal.com
-  - tospotify.com
-domain_keyword_set:
-  - spotify
-host-suffix, scdn.co, Spotify
-host-suffix, tospotify.com, Spotify
-host-suffix, spotify.com, Spotify
-host-suffix, spotifycdn.com, Spotify
+# Spotify - host
+host, audio4-ak-spotify-com.akamaized.net, Spotify
+host, cdn-spotify-experiments.conductrics.com, Spotify
+host, heads-ak-spotify-com.akamaized.net, Spotify
+host, spotify.com.edgesuite.net, Spotify
+host, spotify.map.fastly.net, Spotify
+host, spotify.map.fastlylb.net, Spotify
 
+# Spotify - host-suffix
+host-suffix, audio-ak-spotify-com.akamaized.net, Spotify
+host-suffix, byspotify.com, Spotify
+host-suffix, heads4-ak-spotify-com.akamaized.net, Spotify
+host-suffix, pscdn.co, Spotify
+host-suffix, scdn.co, Spotify
+host-suffix, spoti.fi, Spotify
+host-suffix, spotify-com.akamaized.net, Spotify
+host-suffix, spotify-everywhere.com, Spotify
+host-suffix, spotify.app.link, Spotify
+host-suffix, spotify.com, Spotify
+host-suffix, spotify.design, Spotify
+host-suffix, spotifycdn.com, Spotify
+host-suffix, spotifycdn.net, Spotify
+host-suffix, spotifycharts.com, Spotify
+host-suffix, spotifycodes.com, Spotify
+host-suffix, spotifyforbrands.com, Spotify
+host-suffix, spotifyjobs.com, Spotify
+host-suffix, spotifynewsroom.jp, Spotify
+host-suffix, spotilocal.com, Spotify
+host-suffix, tospotify.com, Spotify

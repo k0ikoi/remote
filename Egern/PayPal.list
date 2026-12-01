@@ -1,0 +1,11 @@
+#paypal
+host-suffix, paypal.com, PayPal
+host-suffix, paypalobjects.com, PayPal
+host-suffix, braintreegateway.com, PayPal
+host-suffix, braintree-api.com, PayPal
+host-suffix, paypalcorp.com, PayPal
+host-suffix, paypal.me, PayPal
+host-suffix, data.service.paypal.com, PayPal
+host-suffix, honey.io, PayPal
+host-suffix, venmo.com, PayPal
+host-suffix, xoom.com, PayPal

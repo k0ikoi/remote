@@ -1,7 +1,44 @@
-no_resolve: true
-domain_suffix_set:
-  - tiktok.com
-  - tiktokcdn.com
-  - tiktokv.com
-domain_keyword_set:
-  - tiktok
+host-suffix, tiktok.com, Tiktok
+host-suffix, tik-tokapi.com, Tiktok
+host-suffix, musical.ly, Tiktok
+host-suffix, muscdn.com, Tiktok
+host-suffix, tiktokv.com, Tiktok
+host-suffix, tiktokv.eu, Tiktok
+host-suffix, tiktokv.us, Tiktok
+host-suffix, tiktokvapp.com, Tiktok
+host-suffix, tiktokcdn.com, Tiktok
+host-suffix, tiktokcdn-us.com, Tiktok
+host-suffix, tiktokcdn-eu.com, Tiktok
+host-keyword, tiktokcdn, Tiktok
+host-suffix, tiktokeu-cdn.com, Tiktok
+host-suffix, tiktokrow-cdn.com, Tiktok
+host-suffix, ttcdn-us.com, Tiktok
+host-suffix, ttlivecdn.com, Tiktok
+host-suffix, tiktokstaticb.com, Tiktok
+host-suffix, ttwstatic.com, Tiktok
+host-suffix, tiktokd.net, Tiktok
+host-suffix, tiktokd.org, Tiktok
+host-suffix, tiktok-row.net, Tiktok
+host-suffix, ttoverseaus.net, Tiktok
+host-suffix, tiktokw.eu, Tiktok
+host-suffix, tiktokw.us, Tiktok
+host-suffix, tiktok-minis.com, Tiktok
+host-suffix, tiktokminis.us, Tiktok
+host-suffix, tiktokshop.com, Tiktok
+host-suffix, tiktokglobalshopv.com, Tiktok
+host-suffix, ibyteimg.com, Tiktok
+host-suffix, ibytedtos.com, Tiktok
+host-suffix, ibytedapm.com, Tiktok
+host-suffix, bytedapm.com, Tiktok
+host-suffix, byteoversea.com, Tiktok
+host-suffix, byteoversea.net, Tiktok
+host-suffix, tiktokcdn.com.akamaized.net, Tiktok
+host-suffix, tiktokcdn.com.edgesuite.net, Tiktok
+host-suffix, tiktokcdn-us.com.edgesuite.net, Tiktok
+host-suffix, tiktokv.com.edgesuite.net, Tiktok
+host-suffix, tiktokv.com.edgekey.net, Tiktok
+
+host, roovza.inapps.appsflyersdk.com, Tiktok
+host, roovza.skadsdk.appsflyersdk.com, Tiktok
+host, roovza.launches.appsflyersdk.com, Tiktok
+host, roovza-launches.appsflyersdk.com, Tiktok

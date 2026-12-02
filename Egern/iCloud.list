@@ -1,4 +1,12 @@
-.icloud.com
-.icloud.com.cn
-.icloud-content.com
-.icloud-content.com.cn
+# iCloud - 文字给的
+host-suffix, icloud.com, iCloud
+host-suffix, icloud.com.cn, iCloud
+host-suffix, icloud-content.com, iCloud
+host-suffix, icloud-content.com.cn, iCloud
+
+# iCloud - 图里给的
+host-suffix, amazonaws.com, iCloud
+host-suffix, blobstore.apple.com, iCloud
+host, apple-relay.cloudflare.com, iCloud
+host-suffix, content-storage-upload.googleapis.com, iCloud
+host-suffix, content-storage-download.googleapis.com, iCloud

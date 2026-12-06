@@ -9,10 +9,13 @@
 .fbaddins.com
 .fbcdn.com
 .fbcdn.net
+.fbmessenger.com
 .fbsbx.com
 .fbsbx.net
 .fbworkmail.com
 .ig.me
+.igcdn.com
+.instagr.am
 .instagram.com
 .m.me
 .messenger.com
@@ -27,9 +30,11 @@
 .threads.com
 .threads.net
 .wa.me
+.whatsapp.biz
 .whatsapp.com
 .whatsapp.net
 IP-ASN,32934,no-resolve
 IP-ASN,63293,no-resolve
 IP-ASN,54115,no-resolve
 IP-ASN,149642,no-resolve
+user-agent, WhatsApp*, Facebook

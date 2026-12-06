@@ -1,1 +1,18 @@
-a
+# AlipayHK — log-measured
+host, myh2hk.alipay.com, AlipayHK
+host, imdap-sea.alipay.com, AlipayHK
+host, gw-intl.alipayobjects.com, AlipayHK
+host-suffix, alipay.hk, AlipayHK
+host-suffix, marmot-cloud.com, AlipayHK
+
+# Alipay (mainland) — log-measured
+host-suffix, alipay.com, Alipay
+host-suffix, alipay.com.cn, Alipay
+host-suffix, alipayobjects.com, Alipay
+host-suffix, alibabachengdun.com, Alipay
+host-suffix, aliapp.org, Alipay
+
+# Canonical additions (v2fly data/alibaba + blackmatrix7 Alibaba, NOT seen in this log)
+# host-suffix, alipay.cn, Alipay
+# host-suffix, alipayplus.com, AlipayHK
+# host-suffix, alipaymo.com, AlipayHK

@@ -3,6 +3,8 @@
 # 广告
 host-suffix, ad.line-scdn.net, Reject Select
 
+host-suffix, openchat.line.me, Reject Select
+
 # 首页 / 资讯流
 host, line-home.flvcdn.net, Reject Select
 host, line-home.line-scdn.net, Reject Select

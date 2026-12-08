@@ -1,0 +1,15 @@
+# 云闪付 / 银联 UnionPay
+# 实测命中 22 个主机名, 归并为 3 个后缀
+
+# ---- 精简版 (推荐, 用这 3 条即可) ----
+DOMAIN-SUFFIX,cup.com.cn
+DOMAIN-SUFFIX,95516.com
+DOMAIN-SUFFIX,unionpayintl.com
+
+
+
+# ---- 日志中同时间窗的直连 IP (无域名, 域名规则覆盖不到) ----
+# 同一客户端同一时间窗出现, 疑似云闪付后端 (华为云), 未确认归属, 默认不启用
+IP-CIDR,124.70.0.94/32,no-resolve
+IP-CIDR,1.92.148.235/32,no-resolve
+IP-CIDR,123.60.12.89/32,no-resolve

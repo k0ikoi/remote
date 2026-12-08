@@ -1,0 +1,15 @@
+# 实测命中 25 个主机名: zoom.us 24 个 + zoomdev.us 1 个
+
+# ---- 精简版 (推荐, 用这 2 条即可) ----
+DOMAIN-SUFFIX,zoom.us
+DOMAIN-SUFFIX,zoomdev.us
+
+
+# ---- 媒体面 (UDP, 域名规则已覆盖前两类, IP 覆盖不到) ----
+# 会议音视频走 UDP 8801: *.pao.zoom.us / *.dca.zoom.us (已含在 zoom.us 后缀内)
+# 同时间窗直连 IP, 未确认是否为 Zoom 固定媒体段, 默认不启用:
+IP-CIDR,144.195.37.205/32,no-resolve
+
+# ---- 非日志实测 (公开规则集常见, 默认不启用) ----
+DOMAIN-SUFFIX,zoom.com
+DOMAIN-SUFFIX,zoomgov.com

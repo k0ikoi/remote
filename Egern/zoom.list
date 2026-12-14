@@ -3,7 +3,7 @@
 # ---- 精简版 (推荐, 用这 2 条即可) ----
 DOMAIN-SUFFIX,zoom.us
 DOMAIN-SUFFIX,zoomdev.us
-
+DOMAIN-SUFFIX,onzoom.com
 
 # ---- 媒体面 (UDP, 域名规则已覆盖前两类, IP 覆盖不到) ----
 # 会议音视频走 UDP 8801: *.pao.zoom.us / *.dca.zoom.us (已含在 zoom.us 后缀内)
